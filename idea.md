@@ -1,3 +1,4 @@
-* string includes "\n"
+-[v] string includes "\n"
+* doc
 * IJulia
 * stream
