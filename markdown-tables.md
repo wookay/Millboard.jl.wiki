@@ -1,6 +1,6 @@
-* without show
+* show row header = false
 
-| a   | saf |
-+=====+=====+
-|Foo  |37   |
-|Bar  |101  |
+| A   | B   |
+|-----|-----|
+| Foo | 37  |
+| Bar | 101 |
