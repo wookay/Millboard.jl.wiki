@@ -15,3 +15,9 @@
 | 2 | 7 8   |
 |   |  9 10 |
 | 3 | 11 12 |
+
+|           | first          |
+|           | column         |
+|-----------|----------------|
+|           | Lorem ipsum    |
+| first row | dolor sit amet |
